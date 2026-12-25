@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Úroveň 4</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body class="level">
+
+<div id="room"></div>
+
+<script src="../script.js"></script>
+<script>
+  setupLevel({
+    level: 4,
+    title: 'Jedáleň',
+    image: '../IMGS/LVL4_v3.webp',
+    doorPoly: [[69.2, 25.98], [70.1, 24.63], [78.77, 30.85], [80.04, 33.02], [80.04, 52.5], [78.77, 49.53], [69.2, 43.03]],   // door (% of the picture)
+    mode: 'text',
+    hash: 'f083397feaf71d08c87310b77d072e81ad6dcf4ba13aec2aa63547c56a41a9fb',   // SHA-256 of the correct flag
+    screens: [
+      { title: 'portret_kapitana.png', poly: [[56.46, 16.51], [59.62, 18.67], [61.16, 20.03], [61.16, 29.77], [56.64, 25.98]], bare: true, html: '<img class="portrait-img" alt="" draggable="false" src="../IMGS/portret_kapitana.png">' },
+      { title: 'AUTOMAT', poly: [[12.7, 45.2], [18.2, 41.1], [22.2, 44.1], [22.2, 62.7], [17.4, 66.9], [15.9, 66.1], [15.9, 47.8]],
+        vendingImg: "../IMGS/automat2.webp",
+        vending: [{"code": "10", "price": 15, "name": "MLIEKO", "c1": "#e8edf2", "c2": "#8a9cb4", "note": "Mlieko.\nVlajka v ňom nie je."}, {"code": "11", "price": 20, "name": "KAKAO", "c1": "#8c5634", "c2": "#4a2a18", "note": "Čokoládové mlieko.\nAj tak ťa to nezobudí."}, {"code": "12", "price": 10, "name": "ENERGY", "c1": "#3a6ad8", "c2": "#142a68", "note": "Umlja3JvbGxlZCEgVG90byBqZSBsZW4gYXV0b21hdCBzIGNoaXBzYW1p"}, {"code": "13", "price": 15, "name": "COLA", "c1": "#c84a4a", "c2": "#5a1414", "note": "WRWR MH OHQ VPHW"}, {"code": "14", "price": 18, "name": "ČAJ", "c1": "#6ac58a", "c2": "#1c5a34", "note": "Zelený čaj.\nStudený a bez vlajky."}, {"code": "15", "price": 22, "name": "POMARANČ", "c1": "#e8902a", "c2": "#7a4210", "note": "Pomarančový džús.\nPlatnosť vypršala."}, {"code": "20", "price": 30, "name": "TYČINKA", "c1": "#d8c060", "c2": "#6a5818", "note": "Dátum spotreby: 2143.\nUž je to trochu stará tyčinka."}, {"code": "21", "price": 35, "name": "CHIPSY", "c1": "#e0a030", "c2": "#7a4a10", "note": "3 1 4 1 5 · 9 2 6 5 · 3 5 8 9\n8 4 2 7 · 0 0 0 1 · 6 6 6 0\n1 1 2 3 · 5 8 1 3 · 2 1 3 4"}, {"code": "22", "price": 25, "name": "POLIEVKA", "c1": "#c89040", "c2": "#5a3a10", "note": "Konzerva bez etikety.\nVnútri je len polievka."}, {"code": "23", "price": 20, "name": "SUŠIENKY", "c1": "#c97a4a", "c2": "#5a2a12", "note": "VmxhamthIGplIHYgYXV0b21hdGU/IE5pZSwgc3UgdGFtIGxlbiBzdXNpZW5reQ=="}, {"code": "24", "price": 25, "name": "ORECHY", "c1": "#b08a50", "c2": "#4a3410", "note": "Prázdny obal.\nNiekto vyjedol aj orechy."}, {"code": "25", "price": 18, "name": "CUKRÍKY", "c1": "#d8504a", "c2": "#6a1818", "note": "Cukríky v ovocných príchutiach.\nVlajka nie je v cene."}, {"code": "30", "price": 40, "name": "SENDVIČ", "c1": "#c8a870", "c2": "#5a4a28", "note": "Sendvič z minulého týždňa.\nRadšej ho nejedz."}, {"code": "31", "price": 35, "name": "REZANCE", "c1": "#e0a850", "c2": "#6a4a18", "note": "Instantné rezance.\nChýba horúca voda."}, {"code": "32", "price": 25, "name": "OVOCIE", "c1": "#d86a3a", "c2": "#6a2410", "note": "Ovocná krabička.\nJablko, pomaranč, nič viac."}, {"code": "33", "price": 15, "name": "ŠŤAVA", "c1": "#a8c870", "c2": "#4a6a20", "note": "Zeleninová šťava.\nChutí ako vesmír."}, {"code": "34", "price": 15, "name": "VODA", "c1": "#5aa0e0", "c2": "#1a4070", "note": null}, {"code": "35", "price": 28, "name": "ČOKOLÁDA", "c1": "#7a4a8a", "c2": "#2e1838", "note": "0x4e 0x65 0x20 0x74 0x75 0x20 0x6e 0x69 0x65 0x20 0x6a 0x65"}]}
+    ],
+    hotspots: [
+      { poly: [[47.7, 77.5], [53.5, 73.6], [62.3, 80.9], [56.7, 85.1]], dialog: [{ t: "Jedlo je ešte na stoloch. Zmizli uprostred obeda.", pose: 2 }] },
+      { poly: [[59.3, 68.5], [64.6, 65.0], [73.8, 72.1], [68.9, 76.1]], dialog: [{ t: "Jedlo je ešte na stoloch. Zmizli uprostred obeda.", pose: 2 }] },
+      { poly: [[70.9, 60.6], [76.3, 56.4], [85.5, 63.7], [80.9, 67.7]], dialog: [{ t: "Jedlo je ešte na stoloch. Zmizli uprostred obeda.", pose: 2 }] }
+    ],
+    blinkLayers: ['../IMGS/err1.png', '../IMGS/err2.png', '../IMGS/err3.png', '../IMGS/err4.png'],
+    bubbles: [[87.8, 49.9, 4.0], [88.6, 49.9, 4.2], [89.3, 49.9, 3.8]],
+    hint: ["Pozri sa na portrét na stene. Obrázky vedia ukrývať viac, než je na nich vidieť.", "Každý obrázkový súbor má aj svoje metadáta."],
+    dialog: [
+      { t: "Jedáleň. Tu sa posádka stretávala pri jedle.", pose: 2 },
+      { t: "Nápis ERROR nad pultom bliká už celé hodiny. Radšej si ho nevšímaj.", pose: 1 },
+      { t: "Dvere zase vyžadujú vlajku FLAG{...}. Nikto ju tu nenechal napísanú.", pose: 3 },
+      { t: "Dobre sa rozhliadni. Nie všetko je presne tým, čím sa zdá.", pose: 1 }
+    ],
+    next: '../LVL5/lvl5.html'
+  });
+</script>
+</body>
+</html>
